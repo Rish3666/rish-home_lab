@@ -90,6 +90,13 @@ sudo systemctl enable --now smbd nmbd
 Share config lives at `dotfiles/samba/smb.conf` in this repo (music, nextcloud,
 minecraft, backups, storage — user `rish`).
 
+```bash
+sudo pacman -S samba
+sudo cp ~/rish-kubernetes-home_lab/dotfiles/samba/smb.conf /etc/samba/smb.conf
+sudo smbpasswd -a rish
+sudo systemctl enable --now smbd nmbd
+```
+
 ---
 
 ## 6. Verify everything
